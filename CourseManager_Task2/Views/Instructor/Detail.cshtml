@@ -1,0 +1,44 @@
+﻿@model Instructor
+
+@{
+    ViewData["Title"] = "Detail";
+}
+
+<style>
+    .card {
+        width: 300px;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px #ccc;
+        text-align: center;
+        margin: auto;
+    }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            margin: 10px 0;
+        }
+
+        .card p {
+            margin: 5px 0;
+            color: #555;
+        }
+</style>
+
+<div class="card">
+    <img src="/images/@Model.Image" alt="Instructor Image" />
+
+    <h2>@Model.Name</h2>
+
+    <p><strong>ID:</strong> @Model.Id</p>
+    <p><strong>Address:</strong> @Model.Address</p>
+    <p><strong>Salary:</strong> @Model.Salary</p>
+    <p><strong>Department:</strong> @Model.Department.Name</p>
+    <p><strong>Course:</strong> @Model.Course.Name</p>
+</div>
